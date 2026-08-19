@@ -2,7 +2,7 @@
 
 <p align="center">
   <a href="https://readme-typing-svg.demolab.com">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=6272A4&center=true&vCenter=true&width=435&lines=Estudante+de+Engenharia+de+Software;Desenvolvedor+Full+Stack+em+forma%C3%A7%C3%A3o;Buscando+est%C3%A1gio+em+TI" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=6272A4&center=true&vCenter=true&width=435&lines=Estudante+de+Engenharia+de+Software;Desenvolvedor+Full+Stack+em+forma%C3%A7%C3%A3o;Software+developer" alt="Typing SVG" />
   </a>
 </p>
 
