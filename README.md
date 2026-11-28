@@ -1,48 +1,72 @@
-<h1 align="center">Olá, eu sou Lucas Reali 👋</h1>
+<div align="center">
 
-<p align="center">
-  <a href="https://readme-typing-svg.demolab.com">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=6272A4&center=true&vCenter=true&width=435&lines=Estudante+de+Engenharia+de+Software;Desenvolvedor+Full+Stack+em+forma%C3%A7%C3%A3o;Software+developer" alt="Typing SVG" />
-  </a>
-</p>
+# Lucas Reali
 
-<p align="center">
-  <a href="mailto:lucasrealioficial@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
-  <a href="https://www.linkedin.com/in/lucas-reali" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-  <a href="https://instagram.com/lucasreali06" target="_blank"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/></a>
-</p>
+**Engenheiro de Software** · back-end em Java/Spring e Node/TypeScript · front-end em React<br>
+Graduação na PUCPR · Curitiba, PR
 
----
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=16&duration=3200&pause=1200&color=8B949E&center=true&vCenter=true&width=560&lines=dom%C3%ADnio+no+centro%2C+adapters+nas+bordas;se+%C3%A9+repetitivo%2C+vira+rob%C3%B4;todo+c%C3%B3digo+deveria+lembrar+o+porqu%C3%AA" alt="domínio no centro, adapters nas bordas · se é repetitivo, vira robô · todo código deveria lembrar o porquê" />
 
-### 🧑‍💻 Sobre mim
+</div>
 
-- 🎓 Engenharia de Software na **PUCPR** – 6º período (conclusão: dez/2027)
-- 💬 Comunicação clara, pensamento analítico e adaptabilidade são meus pontos fortes
-- 📍 Curitiba – PR
+<br>
 
----
+```console
+$ cortex why lucasreali
 
-### 🛠️ Tecnologias
+lucasreali · 5 decisões ativas · 0 revogadas
 
-<p align="left">
-  <!-- Back-end -->
-  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=spring-boot&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white"/>
-  <!-- Front-end -->
-  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB"/>
-  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white"/>
-  <img src="https://img.shields.io/badge/TailwindCSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white"/>
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white"/>
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white"/>
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
-  <!-- Banco de dados -->
-  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/>
-  <img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white"/>
-  <!-- Ferramentas -->
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black"/>
-</p>
+#001  back-end como base, full stack por consequência
+      Java + Spring Boot quando o domínio pede rigor,
+      Node + Fastify quando a entrega pede velocidade,
+      React + TypeScript para fechar a ponta.
 
----
+#002  arquitetura é decisão, não estrutura de pastas
+      ports & adapters, domínio sem framework,
+      cobertura de testes como gate de build.
+
+#003  IA no fluxo de trabalho, todo dia
+      agentes escrevem código comigo, mas esquecem o porquê.
+      foi daí que nasceu o Cortex.
+
+#004  se é repetitivo, vira robô
+      hoje: dashboards internos e RPA com Python + Playwright
+      para a operação de telerradiologia da Visus AI.
+
+#005  ensinar para aprender
+      2 semestres como monitor de Raciocínio Algorítmico na PUCPR.
+
+impacto: todos os repositórios abaixo ↓
+```
+
+<!-- Descomente a linha abaixo quando quiser sinalizar que está aberto a propostas:
+> **Aberto a oportunidades** como Engenheiro de Software (full stack ou back-end). Me chama no LinkedIn.
+-->
+
+## Projetos
+
+**[cortex-cli](https://github.com/lucasreali/cortex-cli)**: memória persistente de decisões para agentes de código (Claude Code, Copilot e afins). Cada decisão vira um markdown versionado junto com o código, a busca por significado roda 100% local (EmbeddingGemma-300m em WASM sobre SQLite) e chega ao agente por um servidor MCP. No benchmark do próprio repositório, uma resposta típica gasta cerca de 28× menos tokens do que jogar todas as decisões no contexto.<br>
+`TypeScript` `Bun` `SQLite` `MCP` `GitHub Actions` `Sigstore`
+
+**[url-shortener](https://github.com/lucasreali/url-shortener)**: encurtador de URLs pensado como produção. Arquitetura hexagonal, analytics de cliques orientado a eventos com retry exponencial e dead-letter queue, cache-aside no Valkey e 100% de cobertura de linha e branch como gate de build, com testes de integração contra Postgres, Valkey e RabbitMQ reais.<br>
+`Java 26` `Spring Boot 4.1` `PostgreSQL` `RabbitMQ` `Valkey` `Testcontainers` `Flyway`
+
+**[locus-backend](https://github.com/lucasreali/locus-backend)**: API REST modular em Fastify com validação de ponta a ponta em Zod e documentação OpenAPI gerada a partir das rotas. PostgreSQL com Drizzle, processamento assíncrono com Redis + BullMQ e integração com a API do Gemini.<br>
+`Node.js` `Fastify` `TypeScript` `PostgreSQL` `Redis` `Docker` `Vitest`
+
+**[carteira-digital-front](https://github.com/lucasreali/carteira-digital-front)**: SPA de carteira digital (contas, Pix, transferências e extrato) construída a partir de um contrato OpenAPI como fonte da verdade. Cliente HTTP tipado, Zod validando as respostas e deploy contínuo no Azure Static Web Apps.<br>
+`React` `TypeScript` `TanStack Router/Query` `Tailwind` `Azure`
+
+## Ferramentas
+
+<img src="https://skillicons.dev/icons?i=java,spring,nodejs,ts,react,nextjs,tailwind,py,postgres,redis,rabbitmq,sqlite,docker,githubactions,azure,linux&perline=8" alt="Java, Spring, Node.js, TypeScript, React, Next.js, Tailwind, Python, PostgreSQL, Redis, RabbitMQ, SQLite, Docker, GitHub Actions, Azure, Linux" />
+
+**Testes:** JUnit 5 · Mockito · Testcontainers · JaCoCo · Vitest<br>
+**Práticas:** arquitetura hexagonal · code review · Scrum/Kanban · desenvolvimento com agentes de IA
+
+## Contato
+
+<a href="https://www.linkedin.com/in/lucas-reali"><img src="https://img.shields.io/badge/LinkedIn-lucas--reali-181717?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="mailto:lucasrealioficial@gmail.com"><img src="https://img.shields.io/badge/E--mail-lucasrealioficial%40gmail.com-181717?style=flat-square&logo=gmail&logoColor=white" alt="E-mail" /></a>
+
+<sub>Os porquês de cada projeto estão nos commits.</sub>
