@@ -48,6 +48,9 @@ impacto: todos os repositórios abaixo ↓
 **[cortex-cli](https://github.com/lucasreali/cortex-cli)**: memória persistente de decisões para agentes de código (Claude Code, Copilot e afins). Cada decisão vira um markdown versionado junto com o código, a busca por significado roda 100% local (EmbeddingGemma-300m em WASM sobre SQLite) e chega ao agente por um servidor MCP. No benchmark do próprio repositório, uma resposta típica gasta cerca de 28× menos tokens do que jogar todas as decisões no contexto.<br>
 `TypeScript` `Bun` `SQLite` `MCP` `GitHub Actions` `Sigstore`
 
+**[hive](https://github.com/lucasreali/hive)**: app desktop para rodar vários agentes do Claude Code em paralelo, cada um na sua git worktree. O Hive só observa: lê o estado de cada agente pelos hooks do Claude Code (trabalhando, esperando permissão, erro, subagentes rodando) e mostra worktree, diff e arquivos alterados ao vivo, além de PRs e GitHub Actions via `gh`. Tauri em vez de Electron, com toda a lógica num serviço em Rust, e 100% de cobertura de linha no Rust e no front, mais mutation testing no CI. Roda no Windows (via WSL2) e no macOS.<br>
+`Rust` `Tauri` `React` `TypeScript` `xterm.js` `Bun` `GitHub Actions`
+
 **[url-shortener](https://github.com/lucasreali/url-shortener)**: encurtador de URLs pensado como produção. Arquitetura hexagonal, analytics de cliques orientado a eventos com retry exponencial e dead-letter queue, cache-aside no Valkey e 100% de cobertura de linha e branch como gate de build, com testes de integração contra Postgres, Valkey e RabbitMQ reais.<br>
 `Java 26` `Spring Boot 4.1` `PostgreSQL` `RabbitMQ` `Valkey` `Testcontainers` `Flyway`
 
@@ -59,7 +62,7 @@ impacto: todos os repositórios abaixo ↓
 
 ## Ferramentas
 
-<img src="https://skillicons.dev/icons?i=java,spring,nodejs,ts,react,nextjs,tailwind,py,postgres,redis,rabbitmq,sqlite,docker,githubactions,azure,linux&perline=8" alt="Java, Spring, Node.js, TypeScript, React, Next.js, Tailwind, Python, PostgreSQL, Redis, RabbitMQ, SQLite, Docker, GitHub Actions, Azure, Linux" />
+<img src="https://skillicons.dev/icons?i=java,spring,nodejs,ts,react,nextjs,tailwind,py,rust,tauri,postgres,redis,rabbitmq,sqlite,docker,githubactions,azure,linux&perline=9" alt="Java, Spring, Node.js, TypeScript, React, Next.js, Tailwind, Python, Rust, Tauri, PostgreSQL, Redis, RabbitMQ, SQLite, Docker, GitHub Actions, Azure, Linux" />
 
 **Testes:** JUnit 5 · Mockito · Testcontainers · JaCoCo · Vitest<br>
 **Práticas:** arquitetura hexagonal · code review · Scrum/Kanban · desenvolvimento com agentes de IA
